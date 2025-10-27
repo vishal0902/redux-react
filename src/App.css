@@ -1,0 +1,48 @@
+body {
+  background-color: gainsboro;
+  
+} 
+
+.container {
+  background-color: white;
+  border: 2px solid rgb(234, 228, 228);
+  padding: 20px;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-self: center;
+  justify-content: center;
+  /* width: 50%; */
+  margin-top: 100px;
+  box-shadow: 50px;
+
+}
+
+h1 {
+  color: rgb(84, 82, 82);
+}
+
+.btn {
+  justify-self: center;
+  padding : 5px 25px;
+  margin: 0 50px;
+  background-color: rgb(92, 205, 92);
+  border: 1px solid gray;
+  border-radius: 20px;
+}
+
+.btn:hover {
+  background-color: rgb(44, 234, 101);
+  color: rgb(120, 117, 117);
+}
+
+
+.count-input {
+  display: flex;
+  align-self: center;
+  margin-bottom: 15px;
+  border-radius: 5px;
+  /* max-width: fit-content; */
+  width: 50px;
+
+} 
